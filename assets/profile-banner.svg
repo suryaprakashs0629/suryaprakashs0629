@@ -1,82 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Surya Prakash | Engineering, Software and Exploration</title>
-  <desc id="desc">A premium dark space and engineering banner with a glowing orbital planet, circuit paths and the name Surya Prakash.</desc>
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050813"/>
-      <stop offset=".52" stop-color="#0B1530"/>
-      <stop offset="1" stop-color="#152E61"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C10" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111820" />
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset=".52" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-    <linearGradient id="planet" x1=".15" y1="0" x2=".85" y2="1">
-      <stop offset="0" stop-color="#BAE6FD"/>
-      <stop offset=".28" stop-color="#38BDF8"/>
-      <stop offset=".7" stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#172554"/>
-    </linearGradient>
-    <radialGradient id="atmosphere">
-      <stop offset=".55" stop-color="#38BDF8" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="glow" cx="82%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#090C10" stop-opacity="0" />
     </radialGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity=".055" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1F2937" stroke-width="0.7" opacity="0.45" />
     </pattern>
-    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="8"/>
-    </filter>
-    <clipPath id="planetClip">
-      <circle cx="930" cy="178" r="86"/>
-    </clipPath>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="360" rx="26" fill="url(#background)"/>
-  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-  <ellipse cx="930" cy="178" rx="250" ry="220" fill="url(#atmosphere)"/>
+  <style>
+    .title { font: 700 44px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #F3F4F6; letter-spacing: 1.5px; }
+    .subtitle { font: 500 18px 'Fira Code', 'Consolas', monospace; fill: #10B981; letter-spacing: 1px; }
+    .meta { font: 400 14px 'Fira Code', 'Consolas', monospace; fill: #9CA3AF; }
+    .blink { animation: blink 1.1s step-end infinite; }
+    .orbit-slow { transform-origin: 960px 150px; animation: spin 28s linear infinite; }
+    .orbit-rev { transform-origin: 960px 150px; animation: spin-rev 18s linear infinite; }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spin-rev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
 
-  <g fill="#DCEBFF" opacity=".72">
-    <circle cx="690" cy="72" r="1.8"/><circle cx="748" cy="272" r="1.4"/>
-    <circle cx="808" cy="54" r="1.5"/><circle cx="1075" cy="65" r="1.7"/>
-    <circle cx="1134" cy="126" r="1.2"/><circle cx="1092" cy="286" r="1.8"/>
-    <circle cx="790" cy="320" r="1.1"/><circle cx="1160" cy="230" r="1.2"/>
-    <circle cx="650" cy="190" r="1.2"/><circle cx="1028" cy="324" r="1.1"/>
-  </g>
-  <g fill="none" stroke="#60A5FA" stroke-opacity=".22" stroke-width="1.5">
-    <path d="M0 292H520L565 247H650"/>
-    <path d="M0 310H480L530 260H585"/>
-    <path d="M730 20V56H790V82"/>
-    <path d="M1120 22V60H1160V94"/>
-    <path d="M1120 308H1162V272H1200"/>
-  </g>
-  <g fill="#7DD3FC" opacity=".8">
-    <circle cx="520" cy="292" r="3"/><circle cx="650" cy="247" r="3"/>
-    <circle cx="480" cy="310" r="3"/><circle cx="585" cy="260" r="3"/>
-    <circle cx="790" cy="82" r="3"/><circle cx="1160" cy="94" r="3"/>
-  </g>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="14" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="14" fill="url(#glow)" />
+  <rect x="1" y="1" width="1198" height="298" rx="13" stroke="#21262D" stroke-width="1.5" />
 
-  <g transform="translate(930 178)">
-    <circle r="122" fill="#38BDF8" opacity=".12" filter="url(#glow)"/>
-    <ellipse rx="160" ry="55" transform="rotate(-22)" fill="none" stroke="url(#edge)" stroke-width="2.5" opacity=".82"/>
-    <ellipse rx="174" ry="68" transform="rotate(-22)" fill="none" stroke="#93C5FD" stroke-width="1" opacity=".24"/>
-    <circle r="86" fill="url(#planet)" stroke="#BAE6FD" stroke-opacity=".65" stroke-width="1.5"/>
-    <g clip-path="url(#planetClip)" opacity=".38" fill="none" stroke="#E0F2FE" stroke-width="8">
-      <path d="M-110 -36C-40 -70 12 -18 100 -48"/>
-      <path d="M-110 12C-32 -18 8 28 108 -2"/>
-      <path d="M-100 58C-24 28 28 70 100 38"/>
+  <rect x="58" y="64" width="4" height="172" rx="2" fill="url(#accentBar)" />
+
+  <text x="86" y="102" class="meta">~/suryaprakashs0629 $ ./init_profile.sh</text>
+  <text x="84" y="156" class="title">SURYA PRAKASH</text>
+  <text x="86" y="194" class="subtitle">ECS ENGINEERING · SYSTEMS · COMPUTER VISION<tspan class="blink">_</tspan></text>
+  <text x="86" y="228" class="meta">Atria Institute of Technology, Bengaluru  |  Python · Java · C++ · Flask</text>
+
+  <path d="M 86 262 L 420 262 L 448 234 L 610 234" stroke="#10B981" stroke-width="1.2" opacity="0.35" fill="none" />
+  <circle cx="610" cy="234" r="3.5" fill="#10B981" class="pulse" />
+  <path d="M 650 45 L 760 45 L 785 70" stroke="#F59E0B" stroke-width="1.2" opacity="0.3" fill="none" />
+  <circle cx="785" cy="70" r="3" fill="#F59E0B" class="pulse" />
+
+  <g>
+    <circle cx="960" cy="150" r="95" stroke="#1F2937" stroke-width="1.2" stroke-dasharray="6 6" />
+    <circle cx="960" cy="150" r="64" stroke="#10B981" stroke-width="1" opacity="0.35" />
+    <circle cx="960" cy="150" r="24" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-width="1.8" />
+    <circle cx="960" cy="150" r="6" fill="#10B981" />
+    <g class="orbit-slow">
+      <circle cx="1055" cy="150" r="5" fill="#10B981" />
+      <circle cx="865" cy="150" r="3" fill="#9CA3AF" />
     </g>
-    <path d="M-76 -42C-38 -83 28 -99 68 -57" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="142" cy="-53" r="5" fill="#67E8F9"/>
-    <circle cx="-146" cy="58" r="4" fill="#A78BFA"/>
+    <g class="orbit-rev">
+      <circle cx="960" cy="86" r="4.5" fill="#F59E0B" />
+    </g>
   </g>
-
-  <rect x="72" y="70" width="5" height="212" rx="2.5" fill="url(#edge)"/>
-  <text x="108" y="134" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="1.1">SURYA PRAKASH</text>
-  <text x="111" y="178" fill="#D5E5FF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="2.3">ELECTRONICS &amp; COMPUTER SCIENCE</text>
-  <text x="111" y="211" fill="#7DD3FC" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5">ENGINEERING STUDENT  ·  INDIA</text>
-  <path d="M111 238H480" stroke="url(#edge)" stroke-width="2" stroke-opacity=".8"/>
-  <text x="111" y="272" fill="#B7C7E5" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">CODE  /  CREATE  /  EXPLORE</text>
-  <rect x="1" y="1" width="1198" height="358" rx="25" fill="none" stroke="#8DBBFF" stroke-opacity=".3" stroke-width="2"/>
 </svg>
