@@ -26,15 +26,15 @@
 | **Name** | Surya Prakash |
 | **Role** | Electronics & Computer Science Engineering Student |
 | **Institution** | Atria Institute of Technology, Bengaluru |
-| **Building** | Sign Language to Voice & Text Conversion (ISL focus) · Campus Walkie-Talkie Allocation Engine |
 | **Interests** | Backend Systems · Computer Vision · Assistive Technology · Astrophysics |
 | **Open to** | Software engineering · AI/Computer Vision · Open-source collaboration |
 
 I enjoy understanding how systems work, solving practical problems and turning ideas into working projects. My interests sit at the intersection of **software engineering, accessible technology and computer vision**.
 
-## 🧭 More About Me
+<h1 align="center">🧭 MORE ABOUT ME</h1>
 
-- 🔭 **Currently working on:** An assistive Sign Language to Text & Voice application, with a long-term focus on Indian Sign Language (ISL).
+<p align="center"><i>A little more about what I enjoy, learn and contribute.</i></p>
+
 - 👯 **Open to collaborating on:** Web development, AI/ML, computer vision and useful software projects.
 - 🌱 **Currently learning:** Python, Java, C++, Data Structures & Algorithms, and the fundamentals of AI and computer vision.
 - 💬 **Ask me about:** Python, Java, Git, GitHub, Flask and my engineering projects.
@@ -136,16 +136,22 @@ Artificial Intelligence · Machine Learning · Computer Vision · Hand-Gesture R
 
 ---
 
-## 🤝 Connect
+## 🤝 CONNECT WITH ME
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/suryaprakash0629/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://stackoverflow.com/users/33345039"><img src="https://img.shields.io/badge/Stack_Overflow-0D1117?style=flat-square&logo=stackoverflow&logoColor=F59E0B" alt="Stack Overflow" /></a>
-  &nbsp;
-  <a href="mailto:suryaprakash.s0629@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/suryaprakashs0629"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=F3F4F6" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/suryaprakash0629/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://stackoverflow.com/users/33345039">
+    <img src="https://img.shields.io/badge/STACK_OVERFLOW-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F48024" alt="Find me on Stack Overflow" />
+  </a>
+  <a href="mailto:suryaprakash.s0629@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Send me an email" />
+  </a>
+  <a href="https://github.com/suryaprakashs0629">
+    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Visit my GitHub" />
+  </a>
 </p>
 
+<p align="center"><b>Have an idea or project in mind? Let's connect and build something useful.</b></p>
 <p align="center"><i>Stay curious. Build with intent. Keep exploring.</i></p>
