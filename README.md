@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:080B16,45:111B36,100:2563EB&height=220&section=header&text=Surya%20Prakash&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=ELECTRONICS%20%26%20COMPUTER%20SCIENCE%20ENGINEERING&descSize=14&descAlignY=60&animation=fadeIn" width="100%" alt="Surya Prakash profile header" />
+<img src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/main/assets/profile-banner.svg" width="100%" alt="Surya Prakash — Electronics and Computer Science Engineering Student" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Aspiring+Software+Developer;Python+%7C+Java+%7C+C%2B%2B;Building+practical+projects+with+code;Exploring+AI+%26+Computer+Vision;Curious+about+space%2C+science+%26+technology" alt="Animated introduction" />
@@ -8,12 +8,9 @@
 
 <br/>
 
-<a href="https://github.com/suryaprakashs0629">
-  <img src="https://komarev.com/ghpvc/?username=suryaprakashs0629&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
-</a>
-<a href="https://github.com/suryaprakashs0629?tab=followers">
-  <img src="https://img.shields.io/github/followers/suryaprakashs0629?style=for-the-badge&color=1F6FEB&label=FOLLOWERS" alt="GitHub followers" />
-</a>
+<img src="https://img.shields.io/badge/ECS-ENGINEERING%20STUDENT-172554?style=for-the-badge&labelColor=0B1220" alt="ECS Engineering Student" />
+<img src="https://img.shields.io/badge/SOFTWARE-PROJECT%20BUILDER-1D4ED8?style=for-the-badge&labelColor=0B1220" alt="Software Project Builder" />
+<img src="https://img.shields.io/badge/EXPLORING-AI%20%26%20COMPUTER%20VISION-0E7490?style=for-the-badge&labelColor=0B1220" alt="Exploring AI and Computer Vision" />
 
 </div>
 
@@ -145,6 +142,6 @@ I enjoy turning ideas into working projects, understanding how things work under
 
 ### <i>"Stay curious. Keep building. Make it matter."</i>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:2563EB,55:111B36,100:080B16&height=120&section=footer" width="100%" alt="Profile footer" />
+<sub>Thanks for stopping by — feel free to explore my repositories.</sub>
 
 </div>
