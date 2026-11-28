@@ -14,6 +14,15 @@
 
 </div>
 
+<p align="center">
+  <a href="#-a-little-about-me">ABOUT</a> ·
+  <a href="#-technologies-i-work-with">TECH STACK</a> ·
+  <a href="#-selected-projects">PROJECTS</a> ·
+  <a href="#-github-at-a-glance">GITHUB STATS</a> ·
+  <a href="#-contribution-activity">CONTRIBUTIONS</a> ·
+  <a href="#-find-me-around-the-web">CONNECT</a>
+</p>
+
 ---
 
 ## 👋 A little about me
@@ -99,13 +108,21 @@ I enjoy turning ideas into working projects, understanding how things work under
 
 ---
 
-## 📈 Contribution activity
+## 🐍 Contribution activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suryaprakashs0629&bg_color=1A1B27&color=70A5FD&line=38BDAE&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving through my GitHub contribution calendar" src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
+
+<p align="center">
+  <sub>Generated from my GitHub contribution calendar and refreshed automatically by GitHub Actions.</sub>
+</p>
 
 ---
 
