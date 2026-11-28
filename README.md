@@ -1,59 +1,80 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/main/assets/profile-banner.svg" width="100%" alt="Surya Prakash — Electronics and Computer Science Engineering Student" />
+<img src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/main/assets/profile-banner.svg" width="100%" alt="Surya Prakash — ECS Engineering, Systems and Computer Vision" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Aspiring+Software+Developer;Python+%7C+Java+%7C+C%2B%2B;Building+practical+projects+with+code;Exploring+AI+%26+Computer+Vision;Curious+about+space%2C+science+%26+technology" alt="Animated introduction" />
+<br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Building+practical+software+%26+assistive+tech;Python+%7C+Java+%7C+C%2B%2B+%7C+Flask+%7C+SQL;Exploring+Computer+Vision+%26+Indian+Sign+Language;Curiosity-driven+engineering+from+Bengaluru" alt="Animated typing tagline" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/ECS-ENGINEERING%20STUDENT-172554?style=for-the-badge&labelColor=0B1220" alt="ECS Engineering Student" />
-<img src="https://img.shields.io/badge/SOFTWARE-PROJECT%20BUILDER-1D4ED8?style=for-the-badge&labelColor=0B1220" alt="Software Project Builder" />
-<img src="https://img.shields.io/badge/EXPLORING-AI%20%26%20COMPUTER%20VISION-0E7490?style=for-the-badge&labelColor=0B1220" alt="Exploring AI and Computer Vision" />
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-0D1117?style=flat-square&logo=github&logoColor=10B981" alt="Projects" /></a>
+<a href="#-tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-0D1117?style=flat-square&logo=codeforces&logoColor=F59E0B" alt="Tech Stack" /></a>
+<a href="#-live-telemetry"><img src="https://img.shields.io/badge/TELEMETRY-0D1117?style=flat-square&logo=grafana&logoColor=10B981" alt="Telemetry" /></a>
+<a href="#-connect"><img src="https://img.shields.io/badge/CONNECT-0D1117?style=flat-square&logo=minutemailer&logoColor=F59E0B" alt="Connect" /></a>
 
 </div>
 
-<p align="center">
-  <a href="#-a-little-about-me">ABOUT</a> ·
-  <a href="#-technologies-i-work-with">TECH STACK</a> ·
-  <a href="#-selected-projects">PROJECTS</a> ·
-  <a href="#-github-at-a-glance">GITHUB STATS</a> ·
-  <a href="#-contribution-activity">CONTRIBUTIONS</a> ·
-  <a href="#-find-me-around-the-web">CONNECT</a>
-</p>
-
 ---
 
-## 👋 A little about me
+## ⚡ System Profile
 
-I'm **Surya Prakash**, an Electronics and Computer Science Engineering student at **Atria Institute of Technology, Bengaluru**.
+```json
+{
+  "name": "Surya Prakash",
+  "role": "Electronics & Computer Science Engineering Student",
+  "institution": "Atria Institute of Technology, Bengaluru",
+  "currently_building": [
+    "Sign Language to Voice & Text Conversion (ISL Focus)",
+    "Campus Walkie-Talkie Channel & Time-Slot Allocation Engine"
+  ],
+  "core_interests": [
+    "Backend Systems",
+    "Computer Vision",
+    "Assistive Technology",
+    "Astrophysics"
+  ],
+  "open_to": "Software engineering, AI/CV and open-source collaboration"
+}
+```
 
-I enjoy turning ideas into working projects, understanding how things work under the hood, and learning technologies by building with them.
+I enjoy understanding how systems work, solving practical problems and turning ideas into working projects. My interests sit at the intersection of **software engineering, accessible technology and computer vision**.
 
-- 🔭 **Working on:** An assistive Sign Language to Text & Voice application, with a long-term focus on Indian Sign Language (ISL).
-- 🤝 **Open to:** Collaborating on software development, AI/ML, computer vision and useful student projects.
-- 🌱 **Learning:** Python, Java, C++, Data Structures & Algorithms, and the fundamentals of AI and computer vision.
+<details>
+<summary><b>🧭 More about me</b></summary>
+
+- 🔭 **Currently working on:** An assistive Sign Language to Text & Voice application, with a long-term focus on Indian Sign Language (ISL).
+- 👯 **Open to collaborating on:** Web development, AI/ML, computer vision and useful software projects.
+- 🌱 **Currently learning:** Python, Java, C++, Data Structures & Algorithms, and the fundamentals of AI and computer vision.
 - 💬 **Ask me about:** Python, Java, Git, GitHub, Flask and my engineering projects.
-- 🌌 **Outside code:** Astrophysics, space exploration and science-fiction movies.
+- 🌌 **Beyond code:** Astrophysics, space exploration and science-fiction movies.
+
+</details>
 
 ---
 
-## ⚡ Technologies I work with
+## 🧰 Tech Stack
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Python, Java, C, C++ and JavaScript" />
+**Languages**
 
-### Web, database & developer tools
-<img src="https://skillicons.dev/icons?i=html,css,flask,mysql,sqlite,git,github,vscode" alt="HTML, CSS, Flask, MySQL, SQLite, Git, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Python, Java, C, C++, JavaScript" />
+
+**Web Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,flask" alt="HTML, CSS and Flask" />
+
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" alt="MySQL, SQLite, Git, GitHub and VS Code" />
 
 </div>
 
 <details>
-<summary><b>🔍 Areas I'm currently exploring</b></summary>
-<br/>
+<summary><b>🔬 Technologies and domains I'm exploring</b></summary>
 
 - Artificial Intelligence and Machine Learning
 - Computer Vision and hand-gesture recognition
@@ -64,16 +85,16 @@ I enjoy turning ideas into working projects, understanding how things work under
 
 ---
 
-## 🚀 Selected projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤟 Sign Language to Voice & Text</h3>
-      <p>An assistive technology project exploring camera-based sign/gesture recognition and conversion into readable text and speech. The longer-term direction is to support Indian Sign Language (ISL).</p>
+      <p>An assistive communication project exploring camera-based gesture recognition and conversion into readable text and speech. The long-term direction is support for Indian Sign Language (ISL).</p>
       <p><b>Focus:</b> Camera input · Gesture recognition · Text · Speech</p>
       <a href="https://github.com/suryaprakashs0629/Sign-Language-To-Voice-Text-Conversion">
-        <img src="https://img.shields.io/badge/Explore_Repository-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore sign language project" />
+        <img src="https://img.shields.io/badge/OPEN_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=10B981" alt="Open Sign Language project" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -81,7 +102,7 @@ I enjoy turning ideas into working projects, understanding how things work under
       <p>A Flask web application for managing campus radio-channel requests, time-slot scheduling, priority rules and allocation conflicts.</p>
       <p><b>Focus:</b> Flask · Scheduling · Allocation logic · Conflict detection</p>
       <a href="https://github.com/suryaprakashs0629/E037-ECE-018">
-        <img src="https://img.shields.io/badge/Explore_Repository-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore campus allocation project" />
+        <img src="https://img.shields.io/badge/OPEN_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=10B981" alt="Open campus allocation project" />
       </a>
     </td>
   </tr>
@@ -89,76 +110,70 @@ I enjoy turning ideas into working projects, understanding how things work under
 
 ---
 
-## 📊 GitHub at a glance
+## 📡 Live Telemetry
 
 <div align="center">
 
 <a href="https://github.com/suryaprakashs0629">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=suryaprakashs0629&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=suryaprakashs0629&show_icons=true&theme=transparent&hide_border=true&title_color=10B981&icon_color=F59E0B&text_color=C9D1D9&bg_color=0D1117&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 </a>
 <a href="https://github.com/suryaprakashs0629">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaprakashs0629&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaprakashs0629&layout=compact&theme=transparent&hide_border=true&title_color=10B981&text_color=C9D1D9&bg_color=0D1117" alt="Most used languages" />
 </a>
 
 <br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=suryaprakashs0629&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="72%" src="https://streak-stats.demolab.com?user=suryaprakashs0629&theme=dark&hide_border=true&ring=10B981&fire=F59E0B&currStreakLabel=10B981&background=0D1117" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🐍 Contribution activity
+## 🐍 Contribution Matrix
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake moving through my GitHub contribution calendar" src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/suryaprakashs0629/suryaprakashs0629/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
+
+<sub>Contribution animation generated automatically with GitHub Actions.</sub>
 
 </div>
 
-<p align="center">
-  <sub>Generated from my GitHub contribution calendar and refreshed automatically by GitHub Actions.</sub>
-</p>
+---
+
+## 🎯 Current Trajectory
+
+- [ ] Strengthen Data Structures & Algorithms and problem-solving.
+- [ ] Improve Python, Java and C++ programming.
+- [ ] Develop the Indian Sign Language-focused assistive application.
+- [ ] Explore Machine Learning and Computer Vision fundamentals.
+- [ ] Build practical projects and contribute to open source.
 
 ---
 
-## 🎯 What I'm working towards
-
-- Strengthening problem-solving and Data Structures & Algorithms.
-- Becoming more confident with Python, Java and C++.
-- Building an Indian Sign Language-focused assistive application.
-- Learning the foundations of AI, Machine Learning and Computer Vision.
-- Creating practical projects and contributing to open source.
-
----
-
-## 🤝 Find me around the web
+## 🤝 Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/suryaprakash0629/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" />
 </a>
 <a href="https://stackoverflow.com/users/33345039">
-  <img src="https://img.shields.io/badge/Stack_Overflow-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
+  <img src="https://img.shields.io/badge/STACK_OVERFLOW-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F59E0B" alt="Stack Overflow" />
 </a>
 <a href="mailto:suryaprakash.s0629@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
 </a>
 <a href="https://github.com/suryaprakashs0629">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=F3F4F6" alt="GitHub" />
 </a>
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-### <i>"Stay curious. Keep building. Make it matter."</i>
-
-<sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+<i>“Stay curious. Build with intent. Keep exploring.”</i>
 
 </div>
