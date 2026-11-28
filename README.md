@@ -21,37 +21,24 @@
 
 ## ⚡ System Profile
 
-```json
-{
-  "name": "Surya Prakash",
-  "role": "Electronics & Computer Science Engineering Student",
-  "institution": "Atria Institute of Technology, Bengaluru",
-  "currently_building": [
-    "Sign Language to Voice & Text Conversion (ISL Focus)",
-    "Campus Walkie-Talkie Channel & Time-Slot Allocation Engine"
-  ],
-  "core_interests": [
-    "Backend Systems",
-    "Computer Vision",
-    "Assistive Technology",
-    "Astrophysics"
-  ],
-  "open_to": "Software engineering, AI/CV and open-source collaboration"
-}
-```
+| Field | Details |
+|:--|:--|
+| **Name** | Surya Prakash |
+| **Role** | Electronics & Computer Science Engineering Student |
+| **Institution** | Atria Institute of Technology, Bengaluru |
+| **Building** | Sign Language to Voice & Text Conversion (ISL focus) · Campus Walkie-Talkie Allocation Engine |
+| **Interests** | Backend Systems · Computer Vision · Assistive Technology · Astrophysics |
+| **Open to** | Software engineering · AI/Computer Vision · Open-source collaboration |
 
 I enjoy understanding how systems work, solving practical problems and turning ideas into working projects. My interests sit at the intersection of **software engineering, accessible technology and computer vision**.
 
-<details>
-<summary><b>🧭 More about me</b></summary>
+## 🧭 More About Me
 
 - 🔭 **Currently working on:** An assistive Sign Language to Text & Voice application, with a long-term focus on Indian Sign Language (ISL).
 - 👯 **Open to collaborating on:** Web development, AI/ML, computer vision and useful software projects.
 - 🌱 **Currently learning:** Python, Java, C++, Data Structures & Algorithms, and the fundamentals of AI and computer vision.
 - 💬 **Ask me about:** Python, Java, Git, GitHub, Flask and my engineering projects.
 - 🌌 **Beyond code:** Astrophysics, space exploration and science-fiction movies.
-
-</details>
 
 ---
 
@@ -73,15 +60,9 @@ I enjoy understanding how systems work, solving practical problems and turning i
 
 </div>
 
-<details>
-<summary><b>🔬 Technologies and domains I'm exploring</b></summary>
+### 🔬 Currently Exploring
 
-- Artificial Intelligence and Machine Learning
-- Computer Vision and hand-gesture recognition
-- Indian Sign Language technology
-- Accessible and assistive applications
-
-</details>
+Artificial Intelligence · Machine Learning · Computer Vision · Hand-Gesture Recognition · Indian Sign Language · Assistive Applications
 
 ---
 
@@ -157,23 +138,14 @@ I enjoy understanding how systems work, solving practical problems and turning i
 
 ## 🤝 Connect
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/suryaprakash0629/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=10B981" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://stackoverflow.com/users/33345039"><img src="https://img.shields.io/badge/Stack_Overflow-0D1117?style=flat-square&logo=stackoverflow&logoColor=F59E0B" alt="Stack Overflow" /></a>
+  &nbsp;
+  <a href="mailto:suryaprakash.s0629@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/suryaprakashs0629"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=F3F4F6" alt="GitHub" /></a>
+</p>
 
-<a href="https://www.linkedin.com/in/suryaprakash0629/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn" />
-</a>
-<a href="https://stackoverflow.com/users/33345039">
-  <img src="https://img.shields.io/badge/STACK_OVERFLOW-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F59E0B" alt="Stack Overflow" />
-</a>
-<a href="mailto:suryaprakash.s0629@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
-</a>
-<a href="https://github.com/suryaprakashs0629">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=F3F4F6" alt="GitHub" />
-</a>
-
-<br/><br/>
-
-<i>“Stay curious. Build with intent. Keep exploring.”</i>
-
-</div>
+<p align="center"><i>Stay curious. Build with intent. Keep exploring.</i></p>
