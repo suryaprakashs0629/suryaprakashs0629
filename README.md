@@ -1,6 +1,6 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:172554,100:2563EB&height=190&section=header&text=Surya%20Prakash&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Electronics%20%26%20Computer%20Science%20Engineering%20Student&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:09090B,50:172554,100:2563EB&height=190&section=header&text=Surya%20Prakash&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Electronics%20%26%20Computer%20Science%20Engineering%20Student&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Python+%7C+Java+%7C+C%2B%2B;Building+Projects+That+Solve+Real+Problems;Exploring+AI+%26+Computer+Vision;Learn.+Build.+Improve." alt="Typing SVG" />
@@ -187,6 +187,6 @@ A web-based application designed to manage campus walkie-talkie channel requests
 
 **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:09090B&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:2563EB,50:172554,100:09090B&height=110&section=footer" width="100%" />
 
 </div>
